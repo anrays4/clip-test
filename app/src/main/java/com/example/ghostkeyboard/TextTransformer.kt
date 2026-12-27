@@ -2,14 +2,14 @@ package com.example.ghostkeyboard
 
 object TextTransformer {
 
-    fun transform(input: String): String {
+    fun transform(text: String): String {
         return if (
-            input.length == 32 &&
-            input.matches(Regex("[a-zA-Z0-9]+"))
+            text.trim().length == 32 &&
+            text.trim().matches(Regex("[a-zA-Z0-9]+"))
         ) {
             "Ronaldo"
         } else {
-            input
+            text
         }
     }
 }
